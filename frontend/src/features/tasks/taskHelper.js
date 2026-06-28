@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/api/tasks/"
+const API_URL = "https://smart-task-manager-64te.onrender.com/api/tasks/"
 
 const getTasks = async(token) => {
   const response = await axios.get(API_URL, {
