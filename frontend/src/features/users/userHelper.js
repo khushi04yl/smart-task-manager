@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const API_URL = "http://localhost:5000/api/users/"
+const API_URL = "https://smart-task-manager-64te.onrender.com/api/users/"
 
 const registerUser = async(userData) => {
   const response = await axios.post(API_URL+"signup", userData)
